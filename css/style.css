@@ -1,0 +1,37 @@
+body.sombre {
+    background-color: #121212;
+    color: white;
+}
+
+body.sombre .card {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+body.sombre footer {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+header img {
+    max-width: 80px;
+    height: auto;
+}
+
+@media screen and (max-width: 768px) {
+
+    header .d-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+        margin-top: 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+}
